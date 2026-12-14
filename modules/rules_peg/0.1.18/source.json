@@ -2,8 +2,8 @@
   "integrity": "sha256-1QMaPM5ZLqbQAqSZa+gWV3X9q/Tzk4V9/hYB8CB4qK4=",
   "patch_strip": 0,
   "patches": {
-    "BUILD.bazel.patch": "sha256-KRgrcqbYzsyXJACfVZtIlRdLktaBwk5F0fpQm51b4oY=",
-    "MODULE.bazel.patch": "sha256-26exXAkhk0NqOoK8Vxp5G2krLPCGPKLUc9/8EHD9ZIo=",
+    "BUILD.bazel.patch": "sha256-Z+bOqWr2xaySA/vPAS5pqg4j0GZJmuaMElpjwS0Nt+w=",
+    "MODULE.bazel.patch": "sha256-oAZUJ5KFwhhWM4ylBmI+Ak5rSIbE6zIl4eOTh8AbevY=",
     "peg_BUILD.bazel.patch": "sha256-qzqF1qurdbGEe2VGe25GXjlIzTz/MNSuv4TP1ijMIJA=",
     "peg_defs.bzl.patch": "sha256-TxFfsEdCVaWKQJJOA6hQo3wJqsFNPqKsCBCx5KEtkqs="
   },

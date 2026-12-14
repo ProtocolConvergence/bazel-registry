@@ -2,8 +2,8 @@
   "integrity": "sha256-04P3CcrsmZS/ePrJvLUaeKG61c9hc+oeuT9LalTPWso=",
   "patch_strip": 0,
   "patches": {
-    "BUILD.bazel.patch": "sha256-7RrYPR2/8TscDimV5yCCWLECniNcgsO9XLgNQpvknpA=",
-    "MODULE.bazel.patch": "sha256-c1GaTJs+AWBFUEzzGYniCDDMAgZtf5o6YaQ5guR44lY="
+    "BUILD.bazel.patch": "sha256-AMwB9etlH2oWlcMUqqyMu77dAGAHLtlVkgITltuP7Q8=",
+    "MODULE.bazel.patch": "sha256-pC8S4LeNTT+wk/PEpT4h0lZIM2yEnMsNRDif0qVNtqY="
   },
   "strip_prefix": "libDDD-c0b25d19332826fb7f3edebc5465a732a252b84e",
   "url": "https://github.com/lip6/libDDD/archive/c0b25d19332826fb7f3edebc5465a732a252b84e.tar.gz"
